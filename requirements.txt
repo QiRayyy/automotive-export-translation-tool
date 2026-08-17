@@ -1,0 +1,9 @@
+flask
+python-docx
+openpyxl
+pdfplumber
+Pillow
+easyocr
+requests
+numpy
+pypdfium2

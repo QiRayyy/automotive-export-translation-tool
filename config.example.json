@@ -1,0 +1,5 @@
+{
+  "baidu_app_id": "你的百度翻译 App ID",
+  "baidu_secret_key": "你的百度翻译 Secret Key",
+  "default_lang": "en"
+}
